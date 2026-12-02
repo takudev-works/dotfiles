@@ -17,7 +17,7 @@ uv = "0.13.10"
 awscli = "2.42.3"
 gcloud = "589.0.0"
 terraform = "1.17.2"
-terragrunt = "1.2.2"
+terragrunt = "1.2.3"
 firebase = "15.37.0"
 
 # 開発
