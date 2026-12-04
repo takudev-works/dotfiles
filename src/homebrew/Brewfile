@@ -36,7 +36,6 @@ brew 'wget'
 brew 'yq'
 
 # 言語と実行環境
-brew 'mise'
 brew 'pipenv'
 brew 'pipx'
 brew 'python-tk@3.13'

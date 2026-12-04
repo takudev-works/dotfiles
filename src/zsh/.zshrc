@@ -25,7 +25,7 @@ path=(
   $path
 )
 
-# uv が入る場所
+# uv と mise が入る場所
 path=($path $HOME/.local/bin)
 
 # ツールの設定

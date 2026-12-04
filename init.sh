@@ -34,6 +34,8 @@ main() {
   run_setup "git"
   run_setup "tmux"
   run_setup "mise"
+  # ~/.zshrc の PATH に頼らないのは、init.sh は bash で動き、~/.zshrc を読まないため
+  export PATH="$HOME/.local/bin:$PATH"
 
   log "この repo の依存と git hook を入れます"
   mise trust "$THIS_DIR/mise.toml"
