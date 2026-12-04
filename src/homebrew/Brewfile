@@ -165,5 +165,5 @@ cask 'spotify'
 # AI
 cask 'claude'
 cask 'claude-code'
-cask 'cursor'
 cask 'google-gemini'
+cask 'grok-build-app'
