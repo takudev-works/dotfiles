@@ -1,4 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>takudev-works/dev-config//dist/renovate#v9.3.5"]
+  "extends": ["github>takudev-works/dev-config//dist/renovate#v9.3.5"],
+  "packageRules": [
+    {
+      "description": "uv は 0.13 で不具合があったので 0.12.21 に止める。上げてよくなったら、この規則を消す。",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["uv"],
+      "enabled": false
+    }
+  ]
 }
