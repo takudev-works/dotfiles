@@ -8,7 +8,7 @@ on:
 
 jobs:
   refactor:
-    uses: takudev-works/dev-config/.github/workflows/reusable-refactor.yml@20050738211ffc3dc0a463432110f4beb4f85ac6 # v9.3.5
+    uses: takudev-works/dev-config/.github/workflows/reusable-refactor.yml@c8d0feb3bab871d0a7e2106ec4527e66734c40f7 # v9.3.6
     secrets:
       ORG_CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.ORG_CLAUDE_CODE_OAUTH_TOKEN }}
     permissions:
