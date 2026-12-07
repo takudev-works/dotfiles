@@ -8,6 +8,6 @@ on:
 
 jobs:
   dev-config:
-    uses: takudev-works/dev-config/.github/workflows/reusable-validate.yml@20050738211ffc3dc0a463432110f4beb4f85ac6 # v9.3.5
+    uses: takudev-works/dev-config/.github/workflows/reusable-validate.yml@c8d0feb3bab871d0a7e2106ec4527e66734c40f7 # v9.3.6
     permissions:
       contents: read
