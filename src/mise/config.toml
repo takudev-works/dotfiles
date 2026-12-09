@@ -11,10 +11,10 @@ deno = "2.9.8"
 pnpm = "12.25.1"
 yarn = "1.22.19"
 bun = "1.4.5"
-uv = "0.13.10"
+uv = "0.13.12"
 
 # クラウド
-awscli = "2.42.7"
+awscli = "2.43.1"
 gcloud = "589.0.0"
 terraform = "1.17.2"
 terragrunt = "1.2.3"
