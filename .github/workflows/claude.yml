@@ -12,7 +12,7 @@ on:
 
 jobs:
   claude:
-    uses: takudev-works/dev-config/.github/workflows/reusable-claude.yml@c8d0feb3bab871d0a7e2106ec4527e66734c40f7 # v9.3.6
+    uses: takudev-works/dev-config/.github/workflows/reusable-claude.yml@cc5f8442e64da47d2d39d71838422f542a15538d # v9.3.7
     secrets:
       ORG_CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.ORG_CLAUDE_CODE_OAUTH_TOKEN }}
     permissions:
