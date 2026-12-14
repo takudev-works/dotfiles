@@ -8,7 +8,7 @@ on:
 
 jobs:
   dev-env-review:
-    uses: takudev-works/dev-config/.github/workflows/reusable-dev-env-review.yml@e1a25ff3b1d066b10167f1c81b4d2d2b51ddc5c0 # v9.3.9
+    uses: takudev-works/dev-config/.github/workflows/reusable-dev-env-review.yml@6127141da5a3cc1a56d6524a62a24e975c11e7a3 # v10.3.0
     secrets:
       ORG_CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.ORG_CLAUDE_CODE_OAUTH_TOKEN }}
     permissions:
