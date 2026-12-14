@@ -256,7 +256,7 @@ install_homebrew_pkg() {
   curl -fsSL -o "$pkg" https://github.com/Homebrew/brew/releases/latest/download/Homebrew.pkg
 
   # 署名があるかだけで済ませないのは、Apple が発行した Developer ID なら誰の署名でも通るため
-  if ! pkgutil --check-signature "$pkg" | grep -qE "^ *1\. Developer ID Installer: .+ \($team_id\)$"; then
+  if ! grep -qE "^ *1\. Developer ID Installer: .+ \($team_id\)$" <<<"$(pkgutil --check-signature "$pkg")"; then
     log "エラー: Homebrew.pkg の署名が Homebrew の Team ID（$team_id）のものではありません"
     exit 1
   fi

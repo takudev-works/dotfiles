@@ -208,7 +208,7 @@ configure_security() {
 
   # 許可するアプリのソースは「App Store & Known Developers」（macOS の既定値）
   # spctl での変更は現行 macOS では Recovery からしか行えないため、状態の確認だけする
-  if spctl --status 2>/dev/null | grep -q "assessments enabled"; then
+  if grep -q "assessments enabled" <<<"$(spctl --status 2>/dev/null)"; then
     log "Gatekeeper は有効です"
   else
     log "Gatekeeper が無効です。復旧モード（Recovery OS）で有効にしてください"
@@ -216,7 +216,7 @@ configure_security() {
 
   run_as_admin defaults write /Library/Preferences/com.apple.AccessorySecurity "AccessorySecurityPolicy" -int 1 # アクセサリの接続を「新しいアクセサリの接続を確認」に設定
   run_as_admin defaults write /Library/Preferences/com.apple.security.lockdown "Mode" -bool false               # Lockdown Mode をオフに設定（Lockdown Mode の変更は手動が推奨される）
-  if ! fdesetup status | grep -q "FileVault is On."; then                                                       # FileVault を有効化
+  if ! grep -q "FileVault is On." <<<"$(fdesetup status)"; then                                                 # FileVault を有効化
     run_as_admin fdesetup enable
   else
     log "FileVault は有効なので飛ばします"
