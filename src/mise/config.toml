@@ -1,24 +1,24 @@
 [tools]
 # 言語
 python = "3.15.2"
-node = "26.14.0"
+node = "26.15.0"
 go = "1.27.4"
 ruby = "4.0.10"
 rust = "1.100.1"
 deno = "2.9.8"
 
 # パッケージマネージャ
-pnpm = "12.25.1"
+pnpm = "12.27.0"
 yarn = "1.22.19"
 bun = "1.4.5"
-uv = "0.13.12"
+uv = "0.13.13"
 
 # クラウド
-awscli = "2.43.1"
+awscli = "2.43.3"
 gcloud = "589.0.0"
 terraform = "1.17.3"
-terragrunt = "1.2.3"
-firebase = "15.37.0"
+terragrunt = "1.2.4"
+firebase = "15.38.1"
 
 # 開発
 direnv = "2.38.2"
