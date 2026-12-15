@@ -65,7 +65,7 @@ flowchart TD
 - `src/mac/setup.sh` は、設定を `configure_<対象>` の関数ごとに分けて `main` からループで呼ぶ。最後に ControlCenter・Dock・Finder・NotificationCenter を 1 回ずつ再起動する
 - `src/mac/setup.sh` は、`LSQuarantine` に macOS の既定値 `true` を書き込む
 - スクリプトで変えられない Mac の設定は、README の「手で行う設定」に手順を書き、手動で行う
-- `src/google-jp-input/personal-dict.txt` に Google 日本語入力の個人の辞書を置く。このファイルは `init.sh` から読み込まない
+- Google 日本語入力の個人の辞書は、各マシンの `src/google-jp-input/personal-dict.txt` に置く。このファイルは `.gitignore` に入れて git で管理せず、`init.sh` からも読み込まない
 
 ## MDM モード
 
@@ -90,3 +90,4 @@ flowchart TD
 - [202611120702_git-user-env.md](../adr/202611120702_git-user-env.md)
 - [202612041135_mise-from-github-release.md](../adr/202612041135_mise-from-github-release.md)
 - [202612070955_record-current-structure.md](../adr/202612070955_record-current-structure.md)
+- [202612151345_untrack-personal-dict.md](../adr/202612151345_untrack-personal-dict.md)

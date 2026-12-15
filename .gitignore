@@ -1,3 +1,4 @@
 node_modules/
 .ruby-lsp/
 .claude/settings.local.json
+src/google-jp-input/personal-dict.txt
