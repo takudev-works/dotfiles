@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>takudev-works/dev-config//dist/renovate#v10.3.0"]
+  "extends": ["github>takudev-works/dev-config//dist/renovate#v10.3.0"],
+  "packageRules": [
+    {
+      "matchManagers": ["mise"],
+      "matchPackageNames": ["@microsoft/inshellisense"],
+      "allowedVersions": "!/^0\\.1\\.2$/"
+    }
+  ]
 }

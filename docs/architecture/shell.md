@@ -10,8 +10,8 @@
 
 ## 補完
 
-- ターミナルの補完には inshellisense を使う
-- `src/inshellisense/setup.sh` が `is init zsh` を実行する
+- ターミナルの補完には inshellisense を使う。mise で入れる（[homebrew.md](homebrew.md)）
+- `src/inshellisense/setup.sh` が `mise exec` で `is init zsh` を実行する
 - `src/inshellisense/rc.toml` に `useAliases = true` を書き、alias でも補完を出す
 - `g`・`d`・`tf` の各 alias は、値の末尾に空白を付ける（例: `alias g='git '`）
 
@@ -57,3 +57,4 @@
 - [202611120702_git-user-env.md](../adr/202611120702_git-user-env.md)
 - [202611120703_gm-function.md](../adr/202611120703_gm-function.md)
 - [202612070955_record-current-structure.md](../adr/202612070955_record-current-structure.md)
+- [202612171801_inshellisense-mise.md](../adr/202612171801_inshellisense-mise.md)

@@ -22,6 +22,8 @@ firebase = "15.38.1"
 
 # 開発
 direnv = "2.38.2"
+# 0.1.2 にしないのは、darwin-arm64 版の実行ファイルが pty.node を読み込めず起動しないため
+"npm:@microsoft/inshellisense" = "0.1.1"
 
 [tasks.dotfiles]
 description = "dotfiles の init.sh を動かす。ツール名を付けると、その setup.sh だけを動かす（例: mise run dotfiles homebrew）"
