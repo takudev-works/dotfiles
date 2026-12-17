@@ -52,7 +52,7 @@ Homebrew が入っていなければ、`src/homebrew/setup.sh` は Homebrew/brew
   - 言語: Python・Node・Go・Ruby・Rust・Deno。Node は各 repo の `mise.toml` と同じ版にする
   - パッケージマネージャ: pnpm・yarn・bun・uv
   - クラウドの CLI: AWS CLI・gcloud・Terraform・Terragrunt・Firebase
-  - 開発: direnv
+  - 開発: direnv・inshellisense。inshellisense は npm のバックエンドで入れ、0.1.1 に固定する。`renovate.json` で 0.1.2 への更新を出さない
 - `src/mise/config.toml` には `legacy_version_file = true` と `python.github_attestations = false` を書く
 - `mise install` は `$HOME` で実行する
 
@@ -69,3 +69,4 @@ Homebrew が入っていなければ、`src/homebrew/setup.sh` は Homebrew/brew
 - [202611120704_mdm-ask-formulae.md](../adr/202611120704_mdm-ask-formulae.md)
 - [202612041135_mise-from-github-release.md](../adr/202612041135_mise-from-github-release.md)
 - [202612070955_record-current-structure.md](../adr/202612070955_record-current-structure.md)
+- [202612171801_inshellisense-mise.md](../adr/202612171801_inshellisense-mise.md)
