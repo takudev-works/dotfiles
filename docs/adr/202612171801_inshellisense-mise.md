@@ -15,5 +15,5 @@
   - 0.1.1 の実行ファイルでは書き換わっている
   - 同じ不具合が [microsoft/inshellisense#527](https://github.com/microsoft/inshellisense/issues/527) に報告されている
 - homebrew/core の formula は最新の版しか入れられず、0.1.1 に固定できないため。formula は npm の `@microsoft/inshellisense` を入れているので、mise の npm のバックエンドで同じものを入れられる
-- `is init zsh` を `mise exec` で呼ぶのは、`init.sh` は bash で動き、`mise activate` が通す PATH が無いため
-- Renovate で 0.1.2 だけを除き、それより新しい版は除かないのは、直った版が出たときに更新の PR を受け取るため
+- `init.sh` は bash で動き、`mise activate` で通る PATH を持たない。そのため、`is init zsh` を `mise exec` で呼ぶ
+- Renovate で除く版を 0.1.2 だけにするのは、直った版が出たときに更新の PR を受け取るため
