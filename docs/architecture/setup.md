@@ -57,7 +57,7 @@ flowchart TD
 | markdownlint  | dev-config の `markdownlint-cli2.mjs` を `~/.config/markdownlint/` にリンクする                                   |
 | cspell        | 個人の単語が入った `cspell.json` を `~/.config/cspell` にリンクする                                              |
 | starship      | `starship.toml` を `~/.config/starship.toml` にリンクする                                                        |
-| inshellisense | `rc.toml` を `~/.config/inshellisense/rc.toml` にリンクし、`is reinit` を実行する                                |
+| inshellisense | `rc.toml` を `~/.config/inshellisense/rc.toml` にリンクし、`is init zsh` を実行する                              |
 | claude        | `settings.json` と `statusline-command.sh` を `~/.claude` にリンクする                                           |
 | zsh           | `.hushlogin`・`.zprofile`・`.zshrc` を `~` にリンクする                                                          |
 
@@ -91,4 +91,3 @@ flowchart TD
 - [202612041135_mise-from-github-release.md](../adr/202612041135_mise-from-github-release.md)
 - [202612070955_record-current-structure.md](../adr/202612070955_record-current-structure.md)
 - [202612151345_untrack-personal-dict.md](../adr/202612151345_untrack-personal-dict.md)
-- [202612171736_inshellisense-reinit.md](../adr/202612171736_inshellisense-reinit.md)
