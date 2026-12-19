@@ -147,7 +147,6 @@ cask 'miro'
 cask 'google-drive'
 
 # 入力と翻訳
-cask 'deepl'
 cask 'google-japanese-ime'
 
 # ユーティリティ
